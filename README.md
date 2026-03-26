@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on ai workflows and full-stack development<br>🌱 I’m currently learning javascript <br>
+🔭 I’m currently working on ai workflows and full-stack development
 
 
 ## 🌐 Socials:
